@@ -17,7 +17,7 @@ Construo **aplicações web, APIs e sistemas de negócio**, do frontend ao backe
 `Angular` `TypeScript` `Node.js` `MySQL` -https://mastercode-system-1.onrender.com/login
 
 **Intelligence Kingstar** — Sistema corporativo
-`Angular` `TypeScript` `Fastify` `MySQL`
+`Angular` `TypeScript` `Fastify` `MySQL` -https://kingstar-intelligence-frontend.onrender.com/
 
 **Studio Cifras** — Plataforma musical
 `Angular` `TypeScript` `Fastify` `MySQL` -https://voz-cordas-studio.ai.studio/dashboard
