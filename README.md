@@ -34,6 +34,10 @@ Construo **aplicações web, APIs e sistemas de negócio**, do frontend ao backe
 **ATLAS | Kingstar** — App  -https://atlas-api-blrx.onrender.com/
 `HTML5` `CSS3` `JS` `TypeScript` `FASTIFY` `SQLITE` `MYSQL` `jwt`
 
+**THE AVENGERS MULTIVERSE APP** — App  -https://the-avengers-multiverse-hub.onrender.com/
+`REACT` `CSS3` `TypeScript` `EXPRESS` `RECHART` `MYSQL` 
+
+
 ---
 
 ## 🧰 Stack
